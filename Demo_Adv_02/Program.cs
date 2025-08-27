@@ -12,7 +12,7 @@ namespace Demo_Adv_02
                     Sum += (int?)arrayList[i] ?? 0;
             return Sum;
         }
-        /
+        //=============
         public static int SumList(List<int>? list)
         {
             int Sum = 0;
